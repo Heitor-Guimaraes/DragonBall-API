@@ -1,0 +1,15 @@
+main {
+
+  /* Display em grid para organizar os itens em colunas */
+  display: grid;
+
+  /* Cria colunas automáticas com largura mínima de 250px */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    /* Espaçamento entre os itens */
+    gap: 25px;
+
+
+    padding: 10px;
+}
+
